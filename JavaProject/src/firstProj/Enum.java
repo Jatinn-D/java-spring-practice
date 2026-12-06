@@ -1,0 +1,12 @@
+package firstProj;
+
+public enum Enum {
+	SUPER_ADMIN,
+	ADMIN,
+	STUDENT,
+	TEACHING_STAFF,
+	PARENTS,
+	SECURITY,
+	CLUB_MEMBERS,
+	NON_TEACHING_STAFFS,
+}
